@@ -1,0 +1,57 @@
+{
+  "name": "source",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the source"
+    },
+    "author": {
+      "type": "string",
+      "description": "Author or creator"
+    },
+    "publisher": {
+      "type": "string",
+      "description": "Publisher or institution"
+    },
+    "year": {
+      "type": "string",
+      "description": "Publication year"
+    },
+    "url": {
+      "type": "string",
+      "description": "URL if available online"
+    },
+    "license": {
+      "type": "string",
+      "description": "License or access rights"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "book",
+        "journal",
+        "website",
+        "archive",
+        "museum",
+        "government",
+        "primary_source",
+        "academic_paper",
+        "documentary",
+        "encyclopedia"
+      ],
+      "description": "Type of source"
+    },
+    "credibility_score": {
+      "type": "number",
+      "description": "0-100 credibility score based on source quality"
+    },
+    "language": {
+      "type": "string",
+      "description": "Language of the source"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

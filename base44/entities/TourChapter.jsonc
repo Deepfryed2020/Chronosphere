@@ -1,0 +1,51 @@
+{
+  "name": "TourChapter",
+  "type": "object",
+  "properties": {
+    "tour_slug": {
+      "type": "string",
+      "description": "Slug of the parent tour"
+    },
+    "chapter_number": {
+      "type": "number",
+      "description": "Chapter sequence (1-based)"
+    },
+    "title": {
+      "type": "string",
+      "description": "Chapter title"
+    },
+    "entity_slug": {
+      "type": "string",
+      "description": "Slug of the entity to focus on"
+    },
+    "narration": {
+      "type": "string",
+      "description": "Narration text for this chapter"
+    },
+    "duration": {
+      "type": "number",
+      "description": "Duration in seconds"
+    },
+    "camera_lat": {
+      "type": "number",
+      "description": "Camera target latitude"
+    },
+    "camera_lon": {
+      "type": "number",
+      "description": "Camera target longitude"
+    },
+    "camera_zoom": {
+      "type": "number",
+      "description": "Camera distance multiplier (1-5, lower = closer)"
+    },
+    "timeline_era": {
+      "type": "string",
+      "description": "Timeline era to highlight"
+    }
+  },
+  "required": [
+    "tour_slug",
+    "chapter_number",
+    "title"
+  ]
+}

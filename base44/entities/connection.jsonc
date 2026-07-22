@@ -1,0 +1,91 @@
+{
+  "name": "connection",
+  "type": "object",
+  "properties": {
+    "from_node_id": {
+      "type": "string",
+      "description": "Slug of the source node"
+    },
+    "to_node_id": {
+      "type": "string",
+      "description": "Slug of the target node"
+    },
+    "connection_type": {
+      "type": "string",
+      "enum": [
+        "built_by",
+        "located_in",
+        "related_to",
+        "influenced_by",
+        "evolved_from",
+        "traded_with",
+        "conquered_by",
+        "participated_in",
+        "discovered_by",
+        "created",
+        "destroyed",
+        "suppressed",
+        "sanctioned_by",
+        "headquartered_in",
+        "visited",
+        "affected_by",
+        "theorized_by",
+        "claimed_connection",
+        "searched_for",
+        "popularized_by",
+        "founded",
+        "controlled",
+        "colonized",
+        "produced_in",
+        "transported_via",
+        "enabled",
+        "enabled_by",
+        "relied_on"
+      ],
+      "description": "Type of relationship between the nodes"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "established",
+        "likely",
+        "supported",
+        "disputed",
+        "speculative",
+        "legend",
+        "popular"
+      ],
+      "description": "Evidence category for this connection"
+    },
+    "confidence": {
+      "type": "number",
+      "description": "0-100 confidence score"
+    },
+    "start_date": {
+      "type": "string",
+      "description": "When this relationship began"
+    },
+    "end_date": {
+      "type": "string",
+      "description": "When this relationship ended"
+    },
+    "sources": {
+      "type": "string",
+      "description": "Comma-separated source citations"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional context about this relationship"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of this connection"
+    }
+  },
+  "required": [
+    "from_node_id",
+    "to_node_id",
+    "connection_type",
+    "category"
+  ]
+}

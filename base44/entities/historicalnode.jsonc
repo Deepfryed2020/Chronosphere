@@ -1,0 +1,166 @@
+{
+  "name": "historicalnode",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Display name of the entity"
+    },
+    "slug": {
+      "type": "string",
+      "description": "Unique URL-safe identifier used as graph node key (e.g. 'giza', 'british-empire')"
+    },
+    "aliases": {
+      "type": "string",
+      "description": "Comma-separated alternative names"
+    },
+    "node_type": {
+      "type": "string",
+      "enum": [
+        "site",
+        "city",
+        "nation",
+        "figure",
+        "family",
+        "empire",
+        "civilization",
+        "war",
+        "event",
+        "company",
+        "bank",
+        "commodity",
+        "currency",
+        "trade",
+        "technology",
+        "concept",
+        "religion",
+        "organization",
+        "artifact",
+        "infrastructure"
+      ],
+      "description": "Type of this node in the knowledge graph"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed explanation of this entity"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Short summary of this entity"
+    },
+    "tags": {
+      "type": "string",
+      "description": "Comma-separated tags for categorization"
+    },
+    "lat": {
+      "type": "number",
+      "description": "Latitude for geographic nodes"
+    },
+    "lon": {
+      "type": "number",
+      "description": "Longitude for geographic nodes"
+    },
+    "start_date": {
+      "type": "string",
+      "description": "ISO date or year string for start"
+    },
+    "end_date": {
+      "type": "string",
+      "description": "ISO date or year string for end"
+    },
+    "timeline_precision": {
+      "type": "string",
+      "enum": [
+        "exact",
+        "year",
+        "decade",
+        "century",
+        "millennium",
+        "uncertain"
+      ],
+      "description": "Precision of the date range"
+    },
+    "era": {
+      "type": "string",
+      "description": "Timeline era ID this node belongs to"
+    },
+    "year_label": {
+      "type": "string",
+      "description": "Human-readable year or date range"
+    },
+    "region": {
+      "type": "string",
+      "description": "Geographic region"
+    },
+    "evidence_score": {
+      "type": "number",
+      "description": "0-100 confidence score based on source quality"
+    },
+    "confidence_level": {
+      "type": "string",
+      "enum": [
+        "primary_source",
+        "peer_reviewed",
+        "academic",
+        "consensus",
+        "debated",
+        "speculative",
+        "legend",
+        "mythology",
+        "popular"
+      ],
+      "description": "Evidence confidence level"
+    },
+    "source_references": {
+      "type": "string",
+      "description": "Comma-separated source citations or URLs"
+    },
+    "official_explanation": {
+      "type": "string",
+      "description": "Official/consensus explanation of the event"
+    },
+    "alternative_narratives": {
+      "type": "string",
+      "description": "Alternative explanations separated by |||"
+    },
+    "evidence_supporting": {
+      "type": "string",
+      "description": "Evidence supporting alternative narratives, line-separated"
+    },
+    "evidence_against": {
+      "type": "string",
+      "description": "Evidence against alternative narratives, line-separated"
+    },
+    "incentive_analysis": {
+      "type": "string",
+      "description": "Analysis of who benefits, line-separated"
+    },
+    "key_questions": {
+      "type": "string",
+      "description": "Unanswered questions, line-separated"
+    },
+    "investigation_category": {
+      "type": "string",
+      "enum": [
+        "ancient-origins",
+        "financial-power",
+        "intelligence-operations",
+        "political-power",
+        "military-empire",
+        "corporate-control",
+        "secret-programs",
+        "information-control",
+        "emerging-tech"
+      ],
+      "description": "Investigation theme category"
+    },
+    "category": {
+      "type": "string",
+      "description": "Legacy category tag for filtering"
+    }
+  },
+  "required": [
+    "name",
+    "node_type"
+  ]
+}

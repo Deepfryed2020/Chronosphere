@@ -1,0 +1,58 @@
+{
+  "name": "traderoute",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the trade route"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-safe identifier"
+    },
+    "color": {
+      "type": "string",
+      "description": "Hex color for visualization"
+    },
+    "waypoints": {
+      "type": "string",
+      "description": "JSON array of {lat, lon} waypoints"
+    },
+    "start_date": {
+      "type": "string",
+      "description": "When this route was active"
+    },
+    "end_date": {
+      "type": "string",
+      "description": "When this route ceased"
+    },
+    "commodities": {
+      "type": "string",
+      "description": "Comma-separated commodities traded"
+    },
+    "transport_type": {
+      "type": "string",
+      "enum": [
+        "land",
+        "sea",
+        "river",
+        "rail",
+        "pipeline",
+        "cable",
+        "mixed"
+      ],
+      "description": "Primary mode of transport"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of the route"
+    },
+    "region": {
+      "type": "string",
+      "description": "Geographic region"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

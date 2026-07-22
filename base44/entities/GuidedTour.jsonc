@@ -1,0 +1,56 @@
+{
+  "name": "GuidedTour",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Tour title"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-safe identifier"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description of the tour"
+    },
+    "narrator": {
+      "type": "string",
+      "description": "Narrator name (e.g. 'Ashen Quill')"
+    },
+    "estimated_duration": {
+      "type": "string",
+      "description": "Human-readable duration (e.g. '15 min')"
+    },
+    "tour_type": {
+      "type": "string",
+      "enum": [
+        "documentary",
+        "explorer",
+        "investigation",
+        "educational",
+        "story"
+      ],
+      "description": "Style of tour"
+    },
+    "cover_emoji": {
+      "type": "string",
+      "description": "Emoji for tour cover"
+    },
+    "theme_color": {
+      "type": "string",
+      "description": "Hex color for tour theme"
+    },
+    "tags": {
+      "type": "string",
+      "description": "Comma-separated tags"
+    },
+    "chapter_count": {
+      "type": "number",
+      "description": "Number of chapters"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

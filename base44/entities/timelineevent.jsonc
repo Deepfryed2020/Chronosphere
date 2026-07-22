@@ -1,0 +1,83 @@
+{
+  "name": "timelineevent",
+  "type": "object",
+  "properties": {
+    "entity_slug": {
+      "type": "string",
+      "description": "Slug of the HistoricalNode this event belongs to"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "founding",
+        "construction",
+        "coronation",
+        "migration",
+        "treaty",
+        "discovery",
+        "collapse",
+        "excavation",
+        "battle",
+        "reform",
+        "invention",
+        "death",
+        "birth",
+        "other"
+      ],
+      "description": "Type of historical event"
+    },
+    "title": {
+      "type": "string",
+      "description": "Event title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Event description"
+    },
+    "date_label": {
+      "type": "string",
+      "description": "Human-readable date"
+    },
+    "sort_year": {
+      "type": "number",
+      "description": "Numeric year for sorting (negative for BCE)"
+    },
+    "date_precision": {
+      "type": "string",
+      "enum": [
+        "exact",
+        "year",
+        "decade",
+        "century",
+        "uncertain"
+      ],
+      "description": "Precision of the date"
+    },
+    "location": {
+      "type": "string",
+      "description": "Location name where applicable"
+    },
+    "lat": {
+      "type": "number",
+      "description": "Latitude"
+    },
+    "lon": {
+      "type": "number",
+      "description": "Longitude"
+    },
+    "importance": {
+      "type": "string",
+      "enum": [
+        "critical",
+        "major",
+        "minor",
+        "background"
+      ],
+      "description": "Historical importance level"
+    }
+  },
+  "required": [
+    "entity_slug",
+    "title"
+  ]
+}
